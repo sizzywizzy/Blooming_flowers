@@ -1,4 +1,4 @@
-# Playground Companion - Bloom Vision
+# Cherry Blossom Tree Vision
 
 An interactive computer vision application that overlays a beautiful, responsive cherry blossom tree on your webcam feed. By tracking hand gestures and facial expressions in real-time, the tree reacts dynamically:
 - **Hand Palm Tracking**: Open and close your palm to make the pink cherry blossoms bloom.
