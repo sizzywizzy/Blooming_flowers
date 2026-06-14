@@ -27,13 +27,13 @@ class PetalParticle:
     def __init__(self, width):
         self.x = random.randint(0, width)
         self.y = -20
-        self.vx = random.uniform(-1.74, 1.74) # Increased by 45%
-        self.vy = random.uniform(2.9, 5.8)     # Increased by 45%
+        self.vx = random.uniform(-5.22, 5.22) # Increased speed
+        self.vy = random.uniform(8.7, 17.4)    # Increased speed
         self.size_w = random.randint(7, 11)
         self.size_h = random.randint(5, 8)
         self.angle = random.uniform(0, 360)
-        self.spin = random.uniform(-4.35, 4.35) # Increased by 45%
-        self.sway_speed = random.uniform(2.18, 4.35) # Increased by 45%
+        self.spin = random.uniform(-13.05, 13.05)  # Increased speed
+        self.sway_speed = random.uniform(6.54, 13.05) # Increased speed
         self.sway_offset = random.uniform(0, 2 * math.pi)
         
     def update(self):
